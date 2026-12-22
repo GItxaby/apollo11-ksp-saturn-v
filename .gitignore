@@ -1,0 +1,8 @@
+﻿archive/
+*.mp4
+*.mkv
+*.mov
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
